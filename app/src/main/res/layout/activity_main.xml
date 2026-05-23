@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/bg_main">
+
+    <TextView
+        android:id="@+id/label_monitor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Moniteur de Connexion"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_header"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:id="@+id/txt_watch_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="État : Observateur inactif"
+        android:textSize="16sp"
+        android:padding="10dp"
+        android:background="#E0E0E0"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btn_switch_receiver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Démarrer Observation Avion"
+        android:backgroundTint="@color/brand_primary"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btn_trigger_custom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Déclencher Signal Interne"
+        android:backgroundTint="@color/brand_secondary"/>
+
+</LinearLayout>

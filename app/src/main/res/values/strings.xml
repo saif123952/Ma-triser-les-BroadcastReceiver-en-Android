@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Moniteur Broadcast</string>
+    <string name="title_monitor">Observateur de Signaux</string>
+    <string name="status_inactive">État : En attente d\'activation</string>
+    <string name="status_active">État : Surveillance en cours...</string>
+    <string name="btn_start">Activer le Scan Avion</string>
+    <string name="btn_stop">Couper le Scan Avion</string>
+    <string name="btn_send_custom">Émettre un Signal Local</string>
+</resources>

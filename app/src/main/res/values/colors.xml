@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#3F51B5</color>
+    <color name="brand_secondary">#FF4081</color>
+    <color name="bg_main">#F5F5F5</color>
+    <color name="text_header">#212121</color>
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#F44336</color>
+</resources>
