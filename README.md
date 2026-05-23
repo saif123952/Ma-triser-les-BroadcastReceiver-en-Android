@@ -16,12 +16,7 @@ Les noms des classes ont été modifiés pour une meilleure clarté et pour évi
 *   `StartupListener` : Détecte quand le téléphone a fini de démarrer (Statique).
 *   `UserActionReceiver` : Traite les événements déclenchés manuellement par l'utilisateur.
 
-## 📸 Démonstration
-Voici un aperçu de l'interface utilisateur personnalisée :
 
-![Démonstration de l'application](screenshot.png)
-
-*(Note : Remplacez `screenshot.png` par une capture d'écran réelle de votre émulateur)*
 
 ## 🚀 Installation et Tests
 1.  **Mode Avion** : Cliquez sur "Activer le Scan Avion", puis changez le mode avion dans les paramètres rapides. Un message Toast s'affichera.
